@@ -1,0 +1,10 @@
+{
+  "quiz_channel": 123456789012345678,
+  "minigame_channel": 123456789012345679,
+  "admin_users": [987654321098765432],
+  "interval_minutes": 60,
+  "target_players": 5,
+  "lang_mode": "mixed",
+  "strict_separation": false,
+  "last_update": null
+}
